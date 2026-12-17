@@ -1,0 +1,25 @@
+PaperKite 1.0 - release files
+================================
+
+PaperKite-android.apk  (Android 7.0 and newer)
+  Install: copy to the phone and open it (allow "install unknown apps" once).
+  Prints photos, PDF / text files, web pages, notes and the clipboard through
+  Android's own printing, which finds Wi-Fi printers and offers copies, paper
+  size, colour, two-sided and page range. Other apps can "Share" to PaperKite.
+  Google Play: Play asks for an Android App Bundle (.aab) for new apps. Build one
+  with Android Studio / Gradle from the android/ folder, signed with the same key
+  in android/signing/ (keep that folder private and backed up).
+
+PaperKite-windows.zip  (Windows 10 / 11, needs Python 3.10+)
+  Unzip, double-click install-windows.cmd, then start PaperKite from the Start menu.
+
+PaperKite-linux.tar.gz  (Debian / Ubuntu / Fedora / Arch, needs Python 3.10+)
+  tar xzf PaperKite-linux.tar.gz && sh PaperKite/linux/install.sh
+  Prints to printers set up in the system (CUPS) and straight to Wi-Fi printers.
+
+iOS
+  Not built: Apple only allows iPhone / iPad apps to be built on a Mac with Xcode
+  and published with an Apple Developer account.
+
+Nothing has been uploaded anywhere. To publish, upload these files yourself
+(your website, GitHub Releases, F-Droid / Play Store with your own accounts).

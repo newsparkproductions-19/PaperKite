@@ -1,0 +1,32 @@
+App name (max 30):
+PaperKite
+
+Short description (max 80):
+Print photos, documents, notes and web pages to any printer.
+
+Full description (max 4000):
+PaperKite makes printing simple. Pick what you want to print, check the preview, and send it to any printer at home or in the office.
+
+What you can print
+- Photos from your gallery, turned and fitted to the page automatically
+- PDF documents and text files
+- Web pages: type an address and print it
+- Notes you write in the app
+- Whatever you just copied to the clipboard
+- Anything shared from other apps with "Print with PaperKite"
+
+Printers
+- Wi-Fi and network printers are found through your phone's printing service
+- Choose copies, paper size, colour or black & white, two-sided and page range
+- Save as PDF instead of printing
+
+Private by design
+- No account, no ads, no tracking
+- Your print history stays on your phone
+
+The desktop version for Windows and Linux finds Wi-Fi printers by itself, sends to USB printers, and automatically switches to Wi-Fi when the cable is unplugged.
+
+Category: Productivity
+Contains ads: No
+In-app purchases: No
+Data collected: None
