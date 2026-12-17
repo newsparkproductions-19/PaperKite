@@ -16,9 +16,21 @@ What you can print
 - Anything shared from other apps with "Print with PaperKite"
 
 Printers
-- Wi-Fi and network printers are found through your phone's printing service
-- Choose copies, paper size, colour or black & white, two-sided and page range
+- Finds Wi-Fi and network printers by itself and talks to them directly (driverless IPP, port 9100, LPD)
+- USB printers through an OTG adapter, including IPP-over-USB
+- Prints in PDF, PWG raster, Apple raster, PCL, PostScript or JPEG - chosen automatically or by you
+- Ink and toner levels, test page, add a printer by its address
+- Printer brand plugins still work through "Other printers (Android)"
+
+Print options
+- Live preview, copies, page range, collate, reverse order
+- 12 paper sizes, orientation, 1/2/4/6/9 pages per sheet, scaling, margins
+- Colour or black & white, quality, two-sided, brightness and contrast
 - Save as PDF instead of printing
+
+Make it yours
+- Light or dark theme, 6 accent colours, 3 text sizes
+- Your usual paper, colour, quality and two-sided choices are remembered
 
 Private by design
 - No account, no ads, no tracking

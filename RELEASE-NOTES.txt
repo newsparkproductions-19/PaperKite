@@ -1,11 +1,18 @@
-PaperKite 1.0 - release files
+PaperKite 2.0 - release files
 ================================
 
 PaperKite-android.apk  (Android 7.0 and newer)
   Install: copy to the phone and open it (allow "install unknown apps" once).
-  Prints photos, PDF / text files, web pages, notes and the clipboard through
-  Android's own printing, which finds Wi-Fi printers and offers copies, paper
-  size, colour, two-sided and page range. Other apps can "Share" to PaperKite.
+  Version 2.0 has PaperKite's own print screen: live preview, copies, page range,
+  collate, reverse order, 12 paper sizes, orientation, 1/2/4/6/9 pages per
+  sheet, scaling, margins, colour or black & white, quality, two-sided,
+  brightness and contrast, text font and size. It talks to printers directly:
+  Wi-Fi / network printers (IPP / AirPrint-style / Mopria-style driverless,
+  port 9100, LPD) and USB printers through an OTG adapter (including
+  IPP-over-USB), with print languages PDF, PWG raster, Apple raster, PCL,
+  PostScript and JPEG. Ink levels, test page, add printer by address, save as
+  PDF, Android's print dialog for brand plugins, light/dark theme, 6 accent
+  colours, 3 text sizes and saved default settings. Other apps can "Share" to it.
   Google Play: Play asks for an Android App Bundle (.aab) for new apps. Build one
   with Android Studio / Gradle from the android/ folder, signed with the same key
   in android/signing/ (keep that folder private and backed up).

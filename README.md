@@ -17,7 +17,10 @@ Download page: https://newsparkproductions-19.github.io/PaperKite/ - checksums: 
 ## What it does
 
 - Photos (turned and fitted to the page), PDF and text files, web pages, notes, the clipboard
-- Android: uses the phone's printing service for Wi-Fi printers; share from any app to print
+- Android 2.0: its own print screen with live preview and many options (pages per sheet, scaling, margins,
+  brightness, contrast, fonts...), light/dark theme and accent colours
+- Android talks to printers directly: Wi-Fi/network (driverless IPP, port 9100, LPD) and USB with an OTG adapter,
+  in PDF, PWG raster, Apple raster, PCL, PostScript or JPEG; ink levels and test page; brand plugins still usable
 - Desktop: finds Wi-Fi printers by itself, prints to USB printers, and switches to Wi-Fi when the cable is unplugged
 - Copies, paper size, colour or black & white, two-sided, page range, save as PDF
 - No account, no ads, no tracking - see the [privacy page](https://newsparkproductions-19.github.io/PaperKite/privacy.html)
