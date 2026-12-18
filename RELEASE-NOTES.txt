@@ -17,16 +17,39 @@ PaperKite-android.apk  (Android 7.0 and newer)
   with Android Studio / Gradle from the android/ folder, signed with the same key
   in android/signing/ (keep that folder private and backed up).
 
-PaperKite-windows.zip  (Windows 10 / 11, needs Python 3.10+)
+PaperKite-2.0-windows-setup.exe  (Windows 10 / 11, nothing else needed)
+  Run it and click Install: PaperKite goes in the Start menu (and on the desktop
+  if you tick the box), just for you, no administrator rights. Remove it from
+  Settings > Apps. Silent install: PaperKite-2.0-windows-setup.exe --silent
+  The .exe files aren't code-signed, so SmartScreen may say "Windows protected
+  your PC": click More info > Run anyway.
+
+PaperKite-2.0-windows-portable.exe  (Windows 10 / 11)
+  A single file that runs without installing - handy on a USB stick.
+
+install-paperkite.sh  (Linux, one command)
+  curl -fsSL https://github.com/newsparkproductions-19/PaperKite/releases/latest/download/install-paperkite.sh | bash
+  Uses the .deb on Debian / Ubuntu / Mint (asks for your password), otherwise
+  installs the AppImage just for you. Options: --deb, --appimage, --uninstall.
+  Every download is checked against SHA256SUMS.txt.
+
+PaperKite-2.0-x86_64.AppImage  (any 64-bit Linux with glibc 2.31+: Ubuntu 20.04+,
+  Debian 11+, Fedora 32+, Mint 20+, openSUSE 15.3+, Arch)
+  chmod +x PaperKite-2.0-x86_64.AppImage && ./PaperKite-2.0-x86_64.AppImage
+
+paperkite_2.0_amd64.deb  (Debian 11+, Ubuntu 20.04+, Mint 20+, Pop!_OS, Zorin...)
+  sudo apt install ./paperkite_2.0_amd64.deb     remove: sudo apt purge paperkite
+
+PaperKite-windows.zip  (Windows 10 / 11, Python version, needs Python 3.10+)
   Unzip, double-click install-windows.cmd, then start PaperKite from the Start menu.
 
-PaperKite-linux.tar.gz  (Debian / Ubuntu / Fedora / Arch, needs Python 3.10+)
+PaperKite-linux.tar.gz  (any Linux, Python version, needs Python 3.10+)
   tar xzf PaperKite-linux.tar.gz && sh PaperKite/linux/install.sh
-  Prints to printers set up in the system (CUPS) and straight to Wi-Fi printers.
+  The desktop versions print to printers set up in the system (Windows printers /
+  CUPS) and straight to Wi-Fi printers.
 
 iOS
   Not built: Apple only allows iPhone / iPad apps to be built on a Mac with Xcode
   and published with an Apple Developer account.
 
-Nothing has been uploaded anywhere. To publish, upload these files yourself
-(your website, GitHub Releases, F-Droid / Play Store with your own accounts).
+Check a download: compare its SHA-256 with SHA256SUMS.txt.
